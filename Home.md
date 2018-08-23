@@ -1,3 +1,4 @@
+# Tablesorter quick guide # 
 ## Introduction ##
 TableSorter is a jQuery plugin to sort tabular data in the web UI. It consists of 3 cornerstones - markup requirements, styles and javascript. While styles and javascript parts are provided out of the box, making the right markup is of plugin users' concern. In order for TableSorter to work properly, your table should have the right (very simple though) markup. Make use of tbody and thead elements. The controls row should have tsTitles class. The data should be placed inside tsGroup class. You may want to check the examples on index.html to get the right html markup.
 ## Basic usage ##
